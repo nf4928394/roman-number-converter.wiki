@@ -1,5 +1,4 @@
-'''
-Test case 1: int = 2345
+# Test case 1: int = 2345
 
 Step 1: break int into separate values for ones, tens, hund, thou
 
@@ -24,6 +23,3 @@ Step 1: break int into separate values for ones, tens, hund, thou
 
 Step 2: convert the four values into their roman numeral equivalents and add it to an appending string.
 
-
-
-'''
