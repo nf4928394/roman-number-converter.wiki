@@ -1,6 +1,6 @@
-## Welcome to the Roman Numeral/Number Converter wiki! 
+## Welcome to the Roman Numeral/Number Converter Wiki! 
 
-I'm using the wiki to record my notes as I work through creating the converter.py program.
+I'm using the Wiki to document function explanations and test cases as I create the converter.py program.
 
 ### [Release Notes](https://github.com/nf4928394/roman-number-converter/wiki/Release-Notes)
 
