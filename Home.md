@@ -4,9 +4,9 @@ I'm using the Wiki to document function explanations and test cases as I create 
 
 ### [Release Notes](https://github.com/nf4928394/roman-number-converter/wiki/Release-Notes)
 
-### [Notes for romanToNum() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-romanToNum()-function) (complete)
+### [Notes for romanToNum() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-romanToNum()-function)
 
-### [Notes for numToRoman() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-numToRoman()-function) (coming soon!)
+### [Notes for numToRoman() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-numToRoman()-function)
 
-### [Notes for receiveUserInput() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-receiveUserInput()-function) (coming soon!)
+### [Notes for receiveUserInput() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-receiveUserInput()-function)
 
