@@ -7,6 +7,3 @@ I'm using the Wiki to document function explanations and test cases as I create 
 ### [Notes for romanToNum() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-romanToNum()-function)
 
 ### [Notes for numToRoman() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-numToRoman()-function)
-
-### [Notes for receiveUserInput() function](https://github.com/nf4928394/roman-number-converter/wiki/Notes-for-receiveUserInput()-function)
-
